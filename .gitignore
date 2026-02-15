@@ -1,0 +1,7 @@
+# Build scripts (not needed for deployment)
+download_assets.sh
+download_remaining_assets.sh
+
+# OS files
+.DS_Store
+Thumbs.db
